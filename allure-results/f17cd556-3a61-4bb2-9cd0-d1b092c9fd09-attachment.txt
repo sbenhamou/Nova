@@ -1,0 +1,6 @@
+[32mINFO    [0m root:test_careers.py:48 ** BEGIN: DDT: Test the failed apply application (one value missing)
+[32mINFO    [0m root:verifications.py:84 ****** Test firstname missing passed *******
+[32mINFO    [0m root:verifications.py:84 ****** Test lastname missing passed *******
+[32mINFO    [0m root:verifications.py:84 ****** Test email missing passed *******
+[32mINFO    [0m root:verifications.py:84 ****** Test phone number missing passed *******
+[32mINFO    [0m root:test_careers.py:51 ** END: DDT: Test the failed apply application (one value missing)

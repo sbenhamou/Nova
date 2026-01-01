@@ -1,0 +1,4 @@
+[32mINFO    [0m root:test_on_dashboard.py:19 TESTS DASHBOARD
+[32mINFO    [0m root:test_on_dashboard.py:20 ** BEGIN: Test the opening of Nova's website
+[32mINFO    [0m root:verifications.py:73 ****** Test Nova's page html passed *******
+[32mINFO    [0m root:test_on_dashboard.py:25 ** END: Test the opening of Nova's website

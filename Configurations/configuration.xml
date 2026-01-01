@@ -1,0 +1,15 @@
+<PARAMS>
+    <Environnement>
+        <Browser>chrome</Browser>
+        <URL>https://www.novami.com/</URL>
+        <LinkedIn_URL>https://www.linkedin.com/company/nova-ltd./</LinkedIn_URL>
+    </Environnement>
+    <Data>
+        <Search_Field>InNOVAtion</Search_Field>
+    </Data>
+    <Paths>
+        <FailSubmit>C:\\Automation\\Nova\\TestData\\Data.csv</FailSubmit>
+        <Screenshots>C:\\Automation\\Nova\\Screenshots\\</Screenshots>
+        <Resume>C:\\Users\\pc\\Downloads\\Shoshana Benhamou Resume.pdf</Resume>
+    </Paths>
+</PARAMS>

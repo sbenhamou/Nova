@@ -1,0 +1,4 @@
+[32mINFO    [0m root:test_careers.py:19 TESTS CAREERS
+[32mINFO    [0m root:test_careers.py:20 ** BEGIN: Test the presence of the temporary SW QA Engineer position
+[32mINFO    [0m root:verifications.py:84 ****** Test Temporary Qa's position in the page passed *******
+[32mINFO    [0m root:test_careers.py:26 ** END: Test the presence of the temporary SW QA Engineer position

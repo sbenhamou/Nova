@@ -1,0 +1,2 @@
+[32mINFO    [0m root:test_on_dashboard.py:43 ** BEGIN: Test the navigation to LinkedIn Nova's page
+[1m[31mERROR   [0m root:verifications.py:28 ****** Test Nova's linkedIn page failed *******

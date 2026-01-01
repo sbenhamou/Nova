@@ -1,0 +1,3 @@
+[32mINFO    [0m root:test_on_dashboard.py:32 ** BEGIN: Test the search field
+[32mINFO    [0m root:verifications.py:51 ****** Test Search field passed *******
+[32mINFO    [0m root:test_on_dashboard.py:37 ** END: Test the search field

@@ -1,0 +1,34 @@
+
+01/01/2026 10:58:21: INFO: TESTS DASHBOARD
+01/01/2026 10:58:21: INFO: ** BEGIN: Test the opening of Nova's website
+01/01/2026 10:58:25: INFO: ****** Test Nova's page html passed *******
+01/01/2026 10:58:25: INFO: ** END: Test the opening of Nova's website
+01/01/2026 10:58:26: INFO: ** BEGIN: Test the search field
+01/01/2026 10:58:35: INFO: ****** Test Search field passed *******
+01/01/2026 10:58:35: INFO: ** END: Test the search field
+01/01/2026 10:58:35: INFO: ** BEGIN: Test the navigation to LinkedIn Nova's page
+01/01/2026 10:58:42: ERROR: ****** Test Nova's linkedIn page failed *******
+01/01/2026 10:59:20: INFO: TESTS DASHBOARD
+01/01/2026 10:59:20: INFO: ** BEGIN: Test the opening of Nova's website
+01/01/2026 10:59:24: INFO: ****** Test Nova's page html passed *******
+01/01/2026 10:59:24: INFO: ** END: Test the opening of Nova's website
+01/01/2026 10:59:24: INFO: ** BEGIN: Test the search field
+01/01/2026 10:59:33: INFO: ****** Test Search field passed *******
+01/01/2026 10:59:33: INFO: ** END: Test the search field
+01/01/2026 10:59:33: INFO: ** BEGIN: Test the navigation to LinkedIn Nova's page
+01/01/2026 10:59:41: INFO: ****** Test Nova's linkedIn page passed *******
+01/01/2026 10:59:41: INFO: ** END:Test the navigation to LinkedIn Nova's page
+01/01/2026 10:59:41: INFO: ******************************
+01/01/2026 11:00:12: INFO: TESTS CAREERS
+01/01/2026 11:00:12: INFO: ** BEGIN: Test the presence of the temporary SW QA Engineer position
+01/01/2026 11:00:32: INFO: ****** Test Temporary Qa's position in the page passed *******
+01/01/2026 11:00:32: INFO: ** END: Test the presence of the temporary SW QA Engineer position
+01/01/2026 11:00:33: INFO: ** BEGIN: Test apply without resume
+01/01/2026 11:00:49: INFO: ****** Test Apply without resume passed *******
+01/01/2026 11:00:49: INFO: ** END: Test apply without resume
+01/01/2026 11:00:50: INFO: ** BEGIN: DDT: Test the failed apply application (one value missing)
+01/01/2026 11:01:09: INFO: ****** Test firstname missing passed *******
+01/01/2026 11:01:27: INFO: ****** Test lastname missing passed *******
+01/01/2026 11:01:49: INFO: ****** Test email missing passed *******
+01/01/2026 11:02:08: INFO: ****** Test phone number missing passed *******
+01/01/2026 11:02:12: INFO: ** END: DDT: Test the failed apply application (one value missing)
